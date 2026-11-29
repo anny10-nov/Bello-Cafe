@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BELLO CAFÉ | Cafeteria Artesanal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="#graos">Grãos</a>
+      <a href="#xicaras">Xícaras</a>
+      <a href="#acessorios">Acessórios</a>
+      <a href="#pedido">Finalizar Pedido</a>
+      
+      <a href="cadastro.html" id="btn-login">Login</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- O form envolve os produtos: ao clicar em "Fazer pedido", vai para pedido.html -->
+    <form action="pedido.html" method="get">
+
+      <section id="graos">
+        <h2>Grãos Especiais</h2>
+        <p>Grãos selecionados, torrados em pequenos lotes para um sabor único.</p>
+
+        <article>
+
+          <div class="card" style="--valor: 53">
+            <img src="img/cafeclassico.png" alt="Pacote de café clássico" class="imgCafe">
+            <h3>Café Clássico 500g</h3>
+            <p>Torra suave com o aroma e sabor irresistível, no padrão Bello.</p>
+            <p class="preco">R$ 53,00</p>
+            <label class="selecionar-label">
+              <input type="checkbox" name="produto" value="Café Clássico 250g">
+              Carrinho 🛒
+            </label>
+          </div>
+
+          <div class="card" style="--valor: 69.90">
+            <img src="img/cafegourmet.png" alt="Pacote de café gourmet">
+            <h3>Café Gourmet 500g</h3>
+            <p>Torra média, aroma intenso e final adocicado, com notas de cacau </p>
+            <p class="preco">R$ 69,90</p>
+            <label class="selecionar-label">
+              <input type="checkbox" name="produto" value="Café Gourmet 250g">
+              Carrinho 🛒
+            </label>
+          </div>
+
+          <div class="card" style="--valor: 62">
+            <img src="img/cafeimperial.png" alt="Pacote de café imperial">
+            <h3>Café Imperial 250g</h3>
+            <p>Nosso grão premium, com notas frutadas e muito perfume.</p>
+            <p class="preco">R$ 62,00</p>
+            <label class="selecionar-label">
+              <input type="checkbox" name="produto" value="Café Imperial 250g">
+              Carrinho 🛒
+            </label>
+          </div>
+        </article>
+      </section>
+
+      <!-- Seção 2: Xícaras -->
+      <section id="xicaras">
+        <h2>Xícaras</h2>
+        <p>Xícaras artesanais para deixar seu café ainda mais especial.</p>
+
+        <article>
+          <div class="card" style="--valor: 30">
+            <img src="img/xicaraceramica.png" alt="Xícara de cerâmica">
+            <h3>Xícara de Cerâmica</h3>
+            <p>Feita à mão, 180ml, acabamento esmaltado.</p>
+            <p class="preco">R$ 30,00</p>
+            <label class="selecionar-label">
+              <input type="checkbox" name="produto" value="Xícara de Cerâmica">
+              Carrinho 🛒
+            </label>
+          </div>
+
+          <div class="card" style="--valor: 40">
+            <img src="img/canecafosca.png" alt="Caneca fosca">
+            <h3>Caneca Fosca</h3>
+            <p>Caneca de 300ml com acabamento fosco.</p>
+            <p class="preco">R$ 40,00</p>
+            <label class="selecionar-label">
+              <input type="checkbox" name="produto" value="Caneca Fosca">
+              Carrinho 🛒
+            </label>
+          </div>
+        </article>
+      </section>
+
+      <!-- Seção 3: Acessórios -->
+      <section id="acessorios">
+        <h2>Acessórios</h2>
+        <p>Tudo o que você precisa para preparar o café perfeito em casa.</p>
+
+        <article>
+          <div class="card" style="--valor: 25">
+            <img src="https://http2.mlstatic.com/D_Q_NP_686287-MLA120694202981_112026-F.webp" alt="Coador de café">
+            <h3>Coador de Inox</h3>
+            <p>Coador tradicional reutilizável todo em inox resistente.</p>
+            <p class="preco">R$ 25,00</p>
+            <label class="selecionar-label">
+              <input type="checkbox" name="produto" value="Coador de Pano">
+              Carrinho 🛒
+            </label>
+          </div>
+
+          <div class="card" style="--valor: 90">
+            <img src="https://down-br.img.susercontent.com/file/br-11134207-820lc-mo8fql0qp2pwa7" alt="Moedor manual">
+            <h3>Moedor Manual</h3>
+            <p>Moa os grãos na hora e sinta toda a diferença no aroma.</p>
+            <p class="preco">R$ 90,00</p>
+            <label class="selecionar-label">
+              <input type="checkbox" name="produto" value="Moedor Manual">
+              Carrinho 🛒
+            </label>
+          </div>
+        </article>
+      </section>
+
+      <section id="pedido" class="resumo">
+        <h2>Finalizar Pedido</h2>
+        <p>Marque os produtos que deseja e clique no botão abaixo.</p>
+        
+        <p class="total">Total: <span class="valor-total"></span></p>
+        <button type="submit">Fazer pedido</button>
+      </section>
+
+    </form>
+
+  </main>
+
+  <footer>
+    <p>Contato: contato@coffebello.com | (87) 99999-9999</p>
+    <p>Afogados da Ingazeira - PE</p>
+    <p>&copy; 2026 BELLO CAFÉ - Cafeteria Artesanal.</p>
+  </footer>
+
+</body>
+</html>
