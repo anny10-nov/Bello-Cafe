@@ -1,11 +1,10 @@
-/* ===== Paleta de cores (variáveis) =====
-   Para mudar uma cor do site inteiro, altere aqui */
+/* Paleta de cores */
    :root {
-    --verde: #393e1b;        /* verde militar */
+    --verde: #393e1b;
     --verde-escuro: #3a4119;
-    --creme: #f6ecd3;        /* creme */
+    --creme: #f6ecd3; 
     --creme-escuro: #e8dfc8;
-    --marrom: #4a2c1a;       /* marrom café */
+    --marrom: #4a2c1a;
     --marrom-claro: #6f4e37;
   }
   
@@ -145,18 +144,14 @@
     padding: 25px;
   }
   
-  /* ===== Soma do pedido (só CSS, sem JavaScript) =====
-     1) O form cria um contador chamado "total" começando em 0 */
   form {
     counter-reset: total 0;
   }
   
-  /* 2) Cada card com checkbox marcado soma o seu --valor no contador */
   .card:has(input:checked) {
     counter-increment: total var(--valor);
   }
   
-  /* 3) Mostra o valor do contador no lugar do span vazio */
   .valor-total::after {
     content: "R$ " counter(total) ",00";
   }
@@ -177,7 +172,7 @@
     margin-bottom: 10px;
   }
   
-  /* ===== Botões ===== */
+  /* Botões */
   button {
     padding: 12px 25px;
     background-color: var(--marrom);
@@ -256,6 +251,10 @@
     margin-bottom: 5px;
     color: var(--verde-escuro);
   }
+
+   .pagina-cadastro label{
+      color: var(--creme)
+   }
   
   input[type="text"],
   input[type="email"],
