@@ -26,7 +26,7 @@
   }
   
   header {
-    background-image: url('headerimg.png');
+    background-image: url('img/headerimg.png');
     background-size: cover;
     background-position: top;
     min-height: 400px;
@@ -222,7 +222,7 @@
   
   /*Página de cadastro*/
   .pagina-cadastro{
-    background-image: url(header2.png);
+    background-image: url(img/header2.png);
     background-repeat: no-repeat;
     background-size: cover;
     background-color: #272b10;
